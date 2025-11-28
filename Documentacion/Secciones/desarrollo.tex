@@ -1,0 +1,89 @@
+\section*{\centering Desarrollo}
+\subsection*{Plugins}
+Este proyecto consistio en la creacion de una pagina web y la implementacion de plugins para mejorar la experiencia del usuario. \\
+La tematica del proyecto es una tienda de motocicletas, donde se puede ver la lista de motocicletas disponibles para venta y algunos servicios que ofrece la tienda. \\
+Durante el desarrollo del proyecto se implementaron los siguientes plugins: \\
+\begin{itemize}
+    \item \textbf{Star rating - Raty: } Es un plugin que permite agregar calificaciones usando estrellas. 
+    \item \textbf{Enlace:} https://www.jqueryscript.net/other/Full-featured-Star-Rating-Plugin-For-jQuery-Raty.html
+    \item \textbf{Floating WhatsApp Message Button: } Es un plugin que permite agregar un boton flotante que permite enviar un mensaje a whatsapp.
+    \item \textbf{Enlace:} https://www.jqueryscript.net/social-media/Floating-WhatsApp-Message-Button-jQuery.html
+\end{itemize}
+
+\subsection*{\centering Star rating - Raty}
+Para implementar el plugin Star rating - Raty se siguieron los siguientes pasos: 
+\begin{itemize}
+    \item Se descargo el plugin desde la pagina web proporcionada en el enlace.
+    \item En la carpeta del proyecto crearemos una carpeta llamada plugins.
+    \item El archivo descargado (Un comprimido zip) se descomprimio y se buscaron los archivos \textbf{raty.js} y \textbf{raty.css}.
+    \item Se copiaron los archivos \textbf{raty.js} y \textbf{raty.css} a la carpeta plugins.
+    \item En el codigo html, en la seccion del head se agregaron las lineas \textbf{script src="plugins/raty.js" /script} y \textbf{link rel="stylesheet" href="plugins/raty.css"}.
+    \item En el codigo html, en la seccion del body se agrega un \textbf{div} con el id \textbf{raty} y un \textbf{div} con el id \textbf{hint}.
+    \item En el head colocamos otra etiqueta \textbf{script} que contiene el codigo js necesario para implementar el plugin.
+
+\end{itemize}
+\subsection*{Aplicaciones}
+El plugin Star rating - Raty se puede aplicar en cualquier pagina web, el plugin es modificable para que se ajuste a las necesidades del usuario.\\
+Entre las modificaciones que se pueden hacer al plugin estan: 
+\begin{itemize}
+    \item Cambiar el numero de estrellas.
+    \item Cambiar el color de las estrellas.
+    \item Cambiar el icono de las estrellas por algun otro.
+    \item Agregar un texto sobre numero de estrellas escogidas.
+\end{itemize}
+
+Las modificaciones que realizamos al plugin fueron que agregara un cuadro de texto mostrandonos una calificacion por texto (bad, poor, regular, good,gorgeous) y que sea en un rango de 1 a 5 estrellas. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{imgs/ratyJquery.png}
+    \caption{Implementacion del plugin Star rating - Raty}
+    \label{fig:raty}
+\end{figure}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{imgs/calif.png}
+    \caption{Visual de raty}
+    \label{fig:calif}
+\end{figure}
+\newpage
+\subsection*{\centering Floating WhatsApp Message Button}
+Para la implementacion del plugin Floating WhatsApp Message Button se siguieron los siguientes pasos: 
+\begin{itemize}
+    \item Se descargo el plugin desde la pagina web proporcionada en el enlace.
+    \item Descomprimimos la el archivo zip descargado y la carpeta obtenida se copio en la carpeta plugins.
+    \item En el codigo html del index, en la seccion del head se agregan las lineas siguientes:
+\end{itemize}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{imgs/headWP.png}
+    \caption{Seccion del head donde ponemos los archivos del plugin}
+    \label{fig:Seccion del head donde ponemos los archivos del plugin}
+\end{figure}
+\begin{itemize}
+    \item En el codigo html del index, en la seccion del body se agrega un div con la clase floating-wpp.
+    \item En el head se agrega otra etiqueta script que contiene el codigo js necesario para implementar el plugin.
+\end{itemize}
+
+\subsection*{Aplicaciones}
+
+El plugin Floating WhatsApp Message Button es muy util debido a la versatilidad que ofrece, ya que permite agregar un boton flotante que permite enviar un mensaje a un numero de whatsapp. Facilita el contacto entre el usuario y el propietario de la pagina web.\\
+Entre las modificaciones que se le pueden hacer al plugin podemos destacar:
+\begin{itemize}
+    \item Cambiar el numero de telefono.
+    \item Cambiar el texto dentro del "chat".
+    \item Agrgar el mensaje personalizado que se muestra en el popup.
+\end{itemize}
+
+Dentro de las modicaciones que realizamos al plugin fue que, agregamos un numero de telefono al cual se dirigiran los mensajes, agregamos dos mensajes personalizados que se muestran, uno dentro del "chat" y otro en el mensaje que puedes escribir, y por ultimo le agregamos un "titulo" al chat.
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{imgs/WPhead.png}
+    \caption{Seccion del head donde ponemos los archivos del plugin}
+    \end{figure}
+    
+    \begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{imgs/WPBody.png}
+    \caption{Seccion del body donde ponemos el div con la clase floating-wpp}
+    \label{fig:Seccion del body donde ponemos el div con la clase floating-wpp}
+    \end{figure}
